@@ -11,6 +11,7 @@ import QuizPage from './pages/QuizPage';
 import CreateQuiz from './pages/CreateQuiz';
 import Results from './pages/Results';
 import Navbar from './components/Navbar';
+import SmartLink from './components/SmartLink';
 
 function App() {
   const { user, setUser } = useAuthStore();
@@ -41,6 +42,7 @@ function App() {
             <Route path="/results/:quizId" element={user ? <Results /> : <Navigate to="/login" />} />
           </Routes>
         </main>
+        <SmartLink />
       </div>
     </BrowserRouter>
   );
