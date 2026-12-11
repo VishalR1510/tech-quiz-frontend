@@ -152,6 +152,7 @@ export default function Login() {
                 className="btn-primary flex items-center justify-center gap-2 group relative overflow-hidden"
               >
                 Go to Login
+                <SmartLink />
               </button>
             </motion.div>
           ) : (
