@@ -12,6 +12,7 @@ import CreateQuiz from './pages/CreateQuiz';
 import Results from './pages/Results';
 import Navbar from './components/Navbar';
 import SmartLink from './components/SmartLink';
+import DisplayBanner from './components/ads/DisplayBanner';
 
 function App() {
   const { user, setUser } = useAuthStore();
@@ -35,6 +36,7 @@ function App() {
         <ToastContainer />
         <main className="container mx-auto px-4 py-8 max-w-4xl relative z-10">
           <Routes>
+            <DisplayBanner />
             <Route path="/" element={user ? <Dashboard /> : <Navigate to="/login" />} />
             <Route path="/login" element={!user ? <Login /> : <Navigate to="/" />} />
             <Route path="/quiz/:id" element={user ? <QuizPage /> : <Navigate to="/login" />} />
