@@ -35,8 +35,8 @@ function App() {
         <Navbar />
         <ToastContainer />
         <main className="container mx-auto px-4 py-8 max-w-4xl relative z-10">
+          <DisplayBanner />
           <Routes>
-            <DisplayBanner />
             <Route path="/" element={user ? <Dashboard /> : <Navigate to="/login" />} />
             <Route path="/login" element={!user ? <Login /> : <Navigate to="/" />} />
             <Route path="/quiz/:id" element={user ? <QuizPage /> : <Navigate to="/login" />} />
